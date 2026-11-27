@@ -1,0 +1,10 @@
+--- a/util_unittest.cc
++++ b/util_unittest.cc
+@@ -5,6 +5,7 @@
+  * Test util.[ch] module code using gtest.
+  */
+ 
++#include <limits.h>
+ #include <stdio.h>
+ #include <stdlib.h>
+ #include <string.h>

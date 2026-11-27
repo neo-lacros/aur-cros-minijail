@@ -1,0 +1,22 @@
+pkgbase = cros-minijail
+	pkgdesc = ChromiumOS helper binary and library for sandboxing and restricting privileges of services
+	pkgver = 18
+	pkgrel = 1
+	url = https://google.github.io/minijail/
+	arch = x86_64
+	license = BSD-3-Clause
+	checkdepends = gtest
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = glibc
+	depends = libcap
+	depends = python
+	source = minijail::git+https://chromium.googlesource.com/chromiumos/platform/minijail#branch=main
+	source = 0001-util-unittest-include-limits.patch
+	sha256sums = SKIP
+	sha256sums = 068cfc426c9e4f561e432424232ee7c97a425d0e16085bd44ff2c59395d66053
+
+pkgname = cros-minijail
